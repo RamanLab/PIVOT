@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "PIVOT"
+type: software
+abstract: "A supervised multi-omic model that labels the driver genes of each individual tumour as tumour suppressors or oncogenes, even rare drivers altered in a single patient."
+authors:
+  - given-names: "Malvika"
+    family-names: "Sudhakar"
+  - given-names: "Raghunathan"
+    family-names: "Rengaswamy"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/PIVOT"
+url: "https://ramanlab.github.io/software/pivot/"
+license: CC0-1.0
+preferred-citation:
+  type: article
+  title: "Multi-Omic Data Improve Prediction of Personalized Tumor Suppressors and Oncogenes"
+  authors:
+    - given-names: "Malvika"
+      family-names: "Sudhakar"
+    - given-names: "Raghunathan"
+      family-names: "Rengaswamy"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "Frontiers in Genetics"
+  year: 2022
+  volume: "13"
+  start: "854190"
+  doi: "10.3389/fgene.2022.854190"
+
